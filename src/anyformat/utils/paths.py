@@ -21,7 +21,7 @@ def ensure_output_dir(output_path: str) -> Path:
         path = Path.cwd() / path
 
     path.mkdir(parents=True, exist_ok=True)
-    return path
+    return path.resolve()
 
 
 def normalize_path(path: str) -> str:
